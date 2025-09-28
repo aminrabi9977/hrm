@@ -1,0 +1,285 @@
+.theme-light{
+    background-color: rgb(255, 255, 255) !important;
+}
+p{
+    font-family: IRANSans, sans-serif !important;
+    font-weight: bold !important;
+}
+span{
+    font-family: IRANSans, sans-serif !important;
+    direction: rtl !important;
+}
+.css-43tnih{
+    background-color: #f0f0f0 !important;
+}
+a[href*='https://github.com/Chainlit/chainlit'] {
+    visibility: hidden;/* Hides the original text */
+    
+}
+/* username input */
+/* .css-sfk0kq */
+/* .MuiInputBase-input .MuiOutlinedInput-input{ */
+.MuiInputBase-input.MuiOutlinedInput-input{    
+    direction: rtl !important;
+    font-family: IRANSans, sans-serif !important;
+    font-weight: bold !important;
+    
+}
+/* password input */
+/* .css-u2ic66 */
+.MuiInputBase-input.MuiOutlinedInput-input.MuiInputBase-inputAdornedEnd{
+    direction: rtl !important;
+    font-family: IRANSans, sans-serif !important;
+    font-weight: bold !important;
+}
+
+/* password input movement */
+/* .MuiInputBase-root.css-19ntyi6 */
+.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.MuiInputBase-adornedEnd{  
+    display: flex;  
+    flex-direction: row-reverse !important; /* ترتیب عناصر را معکوس می‌کند */  
+    align-items: center !important; /* تراز عمودی عناصر */  
+}  
+/* error user pass */
+div .theme-light div .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation0.MuiAlert-root.MuiAlert-standardError.MuiAlert-standard{
+    display: flex;  
+    flex-direction: row-reverse !important; /* ترتیب عناصر را معکوس می‌کند */  
+    align-items: center !important; /* تراز عمودی عناصر */ 
+    background: #f0f0f0 !important;
+    
+}
+div .theme-dark div .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation0.MuiAlert-root.MuiAlert-standardError.MuiAlert-standard{
+    display: flex;  
+    flex-direction: row-reverse !important; /* ترتیب عناصر را معکوس می‌کند */  
+    align-items: center !important; /* تراز عمودی عناصر */
+}
+.MuiAlert-message{
+    margin-right: 2px !important;
+    direction: rtl !important;
+    font-family: IRANSans, sans-serif !important;
+    font-weight: bold !important;
+}
+/* input message */
+/* .css-10oer18 */
+.MuiInputBase-input.MuiInput-input.MuiInputBase-inputMultiline.MuiInputBase-inputAdornedStart.MuiInputBase-inputAdornedEnd{
+    direction: rtl !important;
+    font-family: IRANSans, sans-serif !important;
+    
+}
+/* .css-1fbn754 */
+.MuiInputBase-root.MuiInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.MuiInputBase-multiline.MuiInputBase-adornedStart.MuiInputBase-adornedEnd{
+    display: flex;  
+    flex-direction: row-reverse !important; /* ترتیب عناصر را معکوس می‌کند */  
+    align-items: center !important; /* تراز عمودی عناصر */ 
+}
+/* feedback */
+/* .css-1y9sa7x */
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.MuiMenu-paper.MuiPopover-paper.MuiMenu-paper{
+    font-family: IRANSans, sans-serif !important;
+}
+/* serach feild */
+/* .css-b66r5p */
+.MuiInputBase-root.MuiInput-root.MuiInputBase-colorPrimary.MuiInputBase-formControl.MuiInputBase-adornedStart{
+ 
+    display: flex;  
+    /* flex-direction: row-reverse !important; ترتیب عناصر را معکوس می‌کند   */
+    align-items: center !important; /* تراز عمودی عناصر */  
+    font-family: IRANSans, sans-serif !important;
+}
+/* .css-1l77l8j */
+.MuiInputBase-input.MuiInput-input.MuiInputBase-inputAdornedStart{
+    direction: rtl;
+}
+/* caption */
+.MuiTooltip-tooltip{
+    font-family: IRANSans, sans-serif !important;
+    font-weight: bold !important;
+
+}
+/* resume detail */
+/* .css-obir1e */
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation0.MuiAlert-root.MuiAlert-standardInfo.MuiAlert-standard{
+    display: flex;  
+     /* معکوس کردن ترتیب دیوژن‌ها */  
+    align-items: center; /* تراز کردن عمودی دیوژن‌ها */  
+    justify-content: space-between; /* فاصله دادن بین دیوژن‌ها */ 
+}    
+.MuiAlert-icon {  
+    margin-left: 0 !important; /* برقراری فاصله خودکار از عنصر چپ */  
+}  
+
+
+/* .css-17xlwvo{
+    margin-right: 100vh !important;
+} */
+
+.css-8kxmdr {
+    visibility: hidden !important;
+    /* background-color: red !important; */
+}
+.css-q28n79{
+    visibility: hidden !important;
+    
+}
+/* attchlink */
+/* .css-1tudgoq */
+.MuiInputAdornment-root.MuiInputAdornment-positionStart.MuiInputAdornment-standard.MuiInputAdornment-sizeMedium{
+    visibility: hidden !important;
+}
+.watermark {
+    visibility: hidden !important;
+    position: sticky !important;
+    width: 500px !important;
+    
+}
+.css-1rplq84 {
+    /* visibility: hidden !important; */
+    /* background-color: red !important; */
+}
+
+/* div .css-h7sokr div .markdown-body p{
+    font-family: B Titr, sans-serif;
+    font-weight: bold;
+    font-size: 1.4rem;
+} */
+.css-1yvzil2{
+    
+background-color: #f5f2f2 !important;
+}
+.css-1yvzil2 p{
+    font-weight: bold !important;
+    font-family: IRANSans, sans-serif !important;
+
+}
+.css-1ofqig9 p{
+    font-weight: bold !important;
+    font-family: IRANSans, sans-serif !important;
+    direction: rtl !important;
+    
+}
+.css-1ofqig9 ol{
+    font-family: IRANSans, sans-serif !important;
+    direction: rtl !important;
+    
+}
+.css-h7sokr p{
+    font-family: IRANSans, sans-serif !important;
+    direction: rtl !important;
+}
+.css-h7sokr ul{
+    font-family: IRANSans, sans-serif !important;
+    direction: rtl !important;
+}
+#header > img:nth-child(2) {
+    max-height: 100px !important;
+    margin-top: 3rem;
+}
+.css-1yvzil2{
+
+    
+    left: 0 !important;
+    }
+.MuiAlert-standard .css-s9uxc2{
+    background-color: red !important;
+}    
+/* .css-1cfrsif{
+    background-color: red !important;
+} */
+/* .css-1xsto0d{
+    background-color: red !important;
+} */
+.css-s9uxc2{
+    
+    
+    width: 8rem !important;
+    height: 50%;
+    margin-right: 20px !important;
+    align-items: center !important;
+    
+}
+.css-sy0zgh{
+    width: 8rem !important;
+    height: 50%;
+    margin-right: 20px !important;
+    align-items: center !important;
+}
+.css-lrlsdz p{
+    direction: rtl; 
+}
+
+/* .css-82m4mj{
+    display: flex !important; 
+    flex-direction: row !important; 
+    justify-content: flex-end !important; */
+/* } */
+.css-18zsr3k{
+    display: flex !important; 
+    flex-direction: row !important; 
+    justify-content: flex-end !important;
+    align-items: center !important;
+    margin-top: 30px;
+}
+/* .css-82m4mj{
+    align-items: center;
+} */
+  
+/* برای اولین div */  
+.MuiStack-root > .MuiPaper-root:nth-of-type(1),
+.MuiStack-root > .MuiPaper-root.css-s9uxc2:nth-of-type(1) {  
+    background-color: #f0f0f0 !important; /* رنگ دلخواه برای اولین div */  
+}  
+
+/* برای دومین div */  
+.MuiStack-root > .MuiPaper-root:nth-of-type(2),
+.MuiStack-root > .MuiPaper-root.css-s9uxc2:nth-of-type(2) {  
+    background-color: #f0f0f0 !important; /* رنگ دلخواه برای دومین div */  
+    margin-top: 0;
+}  
+
+
+
+.MuiStack-root > .MuiPaper-root:nth-of-type(1),
+.MuiStack-root > .MuiPaper-root.css-sy0zgh:nth-of-type(1){  
+    background-color: rgb(33, 33, 33) !important; /* رنگ دلخواه برای اولین div */  
+}  
+
+.MuiStack-root > .MuiPaper-root:nth-of-type(2),
+.MuiStack-root > .MuiPaper-root.css-sy0zgh:nth-of-type(2){  
+    background-color: rgb(33, 33, 33) !important; /* رنگ دلخواه برای اولین div */  
+    margin-top: 0;
+}   
+
+
+/* #e4c8c8 */
+.MuiStack-root > .MuiPaper-root:nth-of-type(1) .markdown-body p {  
+    text-align: right; /* راست‌چین کردن متن */  
+    padding-right: 0;
+}  
+  
+
+.css-ljue79 { 
+    display: flex;  
+    justify-content: space-between; /* فاصله بین فرزندان */  
+  }  
+  
+.css-kfav3h, .message-avatar {  
+    order: 1; /* ترتیب پیش‌فرض این دو div */  
+  }  
+  
+.message-avatar {  
+    order: 2; /* تغییر ترتیب برای نمایش آخر */  
+  }  
+  /* readme */
+.MuiDialogContent-root.MuiDialogContent-dividers{
+        font-family: IRANSans, sans-serif !important;
+        direction: rtl !important;
+        
+}
+.MuiBox-root h1{
+    font-family: IRANSans, sans-serif !important;
+}
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation0.MuiAlert-root.MuiAlert-standardInfo.MuiAlert-standard  {
+    height: 30px !important;
+    width: 85% !important;
+    direction: rtl !important;
+}
